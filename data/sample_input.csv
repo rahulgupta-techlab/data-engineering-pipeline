@@ -1,0 +1,11 @@
+order_id,customer_id,order_date,amount,currency,status
+1001,C001,2026-07-01,129.99,EUR,delivered
+1002,C002,2026-07-01,54.50,EUR,shipped
+1003,C001,2026-07-02,,EUR,pending
+1004,C003,2026-07-02,899.00,EUR,delivered
+1005,C004,not-a-date,45.00,EUR,cancelled
+1006,C002,2026-07-03,12.30,EUR,DELIVERED
+1007,,2026-07-03,76.00,EUR,shipped
+1008,C005,2026-07-04,-10.00,EUR,pending
+1009,C006,2026-07-04,220.00,USD,unknown_status
+1010,C007,2026-07-05,33.10,eur,delivered
