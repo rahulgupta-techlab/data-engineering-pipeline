@@ -57,3 +57,7 @@ the kind of guardrail that matters once a pipeline is scheduled and unattended.
 ```bash
 pytest tests/
 ```
+
+## License
+
+Copyright (c) 2026 Rahul Gupta. All rights reserved. Published for viewing and evaluation only; copying or reuse requires written permission. See [LICENSE](LICENSE).
